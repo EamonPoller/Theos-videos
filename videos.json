@@ -1,28 +1,24 @@
-{
+ {
   "groups": [
-    {
-      "id": "haka",
-      "title": "Haka",
-      "cover": "cover-haka.jpg"
-    }
+    { "id": "haka", "title": "Haka", "cover": "cover-haka.jpg" }
   ],
   "videos": [
     {
       "title": "Haka 1",
       "group": "haka",
-      "file": "video-haka-1.mp4",
+      "file": "https://pub-9dda312890df49f58552c595ad20bf66.r2.dev/Haka1.mov",
       "thumbnail": "thumb-haka-1.jpg"
     },
     {
       "title": "Haka 2",
       "group": "haka",
-      "file": "video-haka-2.mp4",
+      "file": "https://pub-9dda312890df49f58552c595ad20bf66.r2.dev/Haka2.mov",
       "thumbnail": "thumb-haka-2.jpg"
     },
     {
       "title": "Haka 3",
       "group": "haka",
-      "file": "video-haka-3.mp4",
+      "file": "https://pub-9dda312890df49f58552c595ad20bf66.r2.dev/Haka3.mov",
       "thumbnail": "thumb-haka-3.jpg"
     }
   ]
