@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "id": "haka",
+      "title": "Haka",
+      "cover": "cover-haka.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Haka 1",
+      "group": "haka",
+      "file": "video-haka-1.mp4",
+      "thumbnail": "thumb-haka-1.jpg"
+    },
+    {
+      "title": "Haka 2",
+      "group": "haka",
+      "file": "video-haka-2.mp4",
+      "thumbnail": "thumb-haka-2.jpg"
+    },
+    {
+      "title": "Haka 3",
+      "group": "haka",
+      "file": "video-haka-3.mp4",
+      "thumbnail": "thumb-haka-3.jpg"
+    }
+  ]
+}
